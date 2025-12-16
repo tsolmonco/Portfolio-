@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>Цолмон – Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Comic Sans MS", "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #fff6fb);
+      color: #444;
+    }
+
+    .card {
+      max-width: 500px;
+      margin: 60px auto;
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    h1 {
+      color: #ff7aa2;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #ff9bb8;
+      margin-top: 25px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .skill {
+      display: inline-block;
+      background: #ffe0eb;
+      color: #ff5f8a;
+      padding: 8px 14px;
+      border-radius: 20px;
+      margin: 5px;
+      font-size: 14px;
+    }
+
+    .email {
+      margin-top: 10px;
+      font-weight: bold;
+      color: #ff5f8a;
+      word-break: break-all;
+    }
+
+    footer {
+      margin-top: 30px;
+      font-size: 12px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Ганбаатар Цолмон</h1>
+    <p><strong>Портфолио</strong></p>
+
+    <h2>Товч танилцуулга</h2>
+    <p>
+      Амжилт Кибер сургуулийн 9-1 ангийн 14 настай сурагч.
+    </p>
+
+    <h2>Ур чадвар</h2>
+    <div class="skill">Зураг зурах</div>
+    <div class="skill">Энгийн бүтээлүүд</div>
+
+    <h2>Холбоо барих</h2>
+    <p class="email">tsolmon.the.1234@gmail.com</p>
+
+    <footer>
+      © 2025 Цолмон
+    </footer>
+  </div>
+
+</body>
+</html>
